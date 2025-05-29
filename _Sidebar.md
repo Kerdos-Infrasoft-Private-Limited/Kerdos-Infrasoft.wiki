@@ -1,7 +1,7 @@
 # 📘 Kerdos Wiki
 
 ## 🚀 Overview
-- [About Kerdos](Home)
+- [About Kerdos](About)
 - [Mission & Vision](mission-and-vision)
 - [Our Technology Stack](technology-stack)
 
