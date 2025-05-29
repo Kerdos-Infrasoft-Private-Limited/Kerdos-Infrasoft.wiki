@@ -6,10 +6,10 @@
 - [Our Technology Stack](technology-stack)
 
 ## 🧠 Products & Services
-- [Kerdos API Platform](kerdos-api-platform)
-- [AI Chat Application](ai-chat-application)
+- [Kerdos API Platform](https://platform.kerdos.in)
+- [AI Chat Application](https://kerdos.cfd)
 - [Infrastructure Services](infrastructure-services)
-- [Model Context Protocol Servers](model-context-protocol-servers)
+- [Model Context Protocol Servers](https://kerdos.in/mcp)
 
 ## 📦 Developer Docs
 - [API Authentication](api-authentication)
@@ -22,22 +22,16 @@
 - [Server Configuration](server-configuration)
 - [Monitoring & Logging](monitoring-and-logging)
 
-## 📚 Learning & Academy
-- [Kerdos Tech Academy](kerdos-tech-academy)
-- [Courses & Certifications](courses-certifications)
-
 ## 🧩 Integrations
-- [Blockchain](blockchain-integration)
 - [OpenAI & HuggingFace](openai-integration)
-- [Web3 & IPFS](web3-ipfs)
 
 ## 🧑‍💻 Community & Support
-- [Contributing Guidelines](contributing)
-- [FAQ](faq)
-- [Contact & Support](contact)
+- [Contributing Guidelines](https://kerdos.in/contact)
+- [FAQ](https://kerdos.in/faq)
+- [Contact & Support](https://kerdos.in/contact)
 
 ---
 
-🔗 [Visit kerdos.io](https://kerdos.in)  
-📬 info@kerdos.io  
+🔗 [Visit kerdos.in](https://kerdos.in)  
+📬 info@kerdos.in  
 © 2025 Kerdos Infrasoft Pvt. Ltd.
