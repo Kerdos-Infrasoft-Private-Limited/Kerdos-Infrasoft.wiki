@@ -12,10 +12,10 @@
 - [Model Context Protocol Servers](https://kerdos.in/services/mcp-servers)
 
 ## 📦 Developer Docs
-- [API Authentication](api-authentication)
-- [Usage Examples](usage-examples)
-- [Rate Limits & Quotas](rate-limits)
-- [Error Handling](error-handling)
+- [API Authentication](https://platform.kerdos.in)
+- [Usage Examples](https://kerdos.in/docs)
+- [Rate Limits & Quotas](https://kerdos.in/pricing)
+- [XML](https://kerdos.in/sitemap.xml)
 
 ## 🛠 Company Official Links
 - [Official Blog](https://blog.kerdos.in/)
